@@ -39,7 +39,7 @@ I don't have a picture of the spread or my plate just the pre-dinner drinks and 
 
 ![](/images/screen-shot-2026-11-28-at-5.04.28-pm.png)
 
-It was a great night. I was exhausted and hungover the next day, yesterday, and I said there was no way I was going to do anything after work and yet I found myself at 1:30 am behind the DJ booth with Mickal playing a set for no one at Baby's All Right. My DJ name is Ivana B. Wichu.
+It was a great night. I was exhausted and hungover the next day, yesterday, and I said there was no way I was going to do anything after work and yet I found myself at 1:30 am behind the DJ booth with Mickal playing a set for no one at Baby's All Right. My DJ name is Ivana B. Wichu. 
 
 ![](/images/screen-shot-2026-11-28-at-5.06.21-pm.png)
 
