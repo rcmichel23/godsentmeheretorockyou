@@ -11,7 +11,7 @@ image: /images/screen-shot-2026-12-10-at-11.54.34-am.png
 
 ![](/images/screen-shot-2026-12-10-at-11.56.41-am.png)
 
-Shhhh
+I'm sorry we lied
 
 ![](/images/screen-shot-2026-12-10-at-12.00.10-pm.png)
 
@@ -36,3 +36,15 @@ Are you thinking of me out there?
 ![](/images/screen-shot-2026-12-10-at-12.09.36-pm.png)
 
 I'm not sure my old tricks work the way the used to
+
+![](/images/screen-shot-2026-12-10-at-12.14.26-pm.png)
+
+It was so foggy wet and warm so I walked all night
+
+![](/images/screen-shot-2026-12-10-at-12.16.12-pm.png)
+
+When things took a turn for the worst
+
+![](/images/screen-shot-2026-12-10-at-12.17.10-pm.png)
+
+But then I'm back in midtown
