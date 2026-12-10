@@ -28,3 +28,11 @@ One of my favorite houses in the world that I also met Mick Jagger at and everyo
 ![](/images/screen-shot-2026-12-10-at-12.07.31-pm.png)
 
 The time I loved you most on a facetime at 2 am
+
+![](/images/screen-shot-2026-12-10-at-12.09.18-pm.png)
+
+Are you thinking of me out there?
+
+![](/images/screen-shot-2026-12-10-at-12.09.36-pm.png)
+
+I'm not sure my old tricks work the way the used to
