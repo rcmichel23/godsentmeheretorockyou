@@ -25,4 +25,6 @@ I miss u
 
 One of my favorite houses in the world that I also met Mick Jagger at and everyone at the party thought I was a semi-pro
 
-![]()
+![](/images/screen-shot-2026-12-10-at-12.07.31-pm.png)
+
+The time I loved you most on a facetime at 2 am
