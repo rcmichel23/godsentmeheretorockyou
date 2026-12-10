@@ -1,5 +1,5 @@
 ---
-title: I think I saw
+title: nov 29 - dec 9
 date: 2026-12-10T11:53:00.000-05:00
 tags:
   - pics
@@ -7,7 +7,7 @@ image: /images/screen-shot-2026-12-10-at-11.54.34-am.png
 ---
 
 
-## the past week in photos and admissions
+## some photos and admissions
 
 ![](/images/screen-shot-2026-12-10-at-11.56.41-am.png)
 
@@ -47,4 +47,8 @@ When things took a turn for the worst
 
 ![](/images/screen-shot-2026-12-10-at-12.17.10-pm.png)
 
-But then I'm back in midtown
+But then I'm back in midtown and I'm the luckiest girl in the world
+
+![](/images/screen-shot-2026-12-10-at-12.19.51-pm.png)
+
+I don't know what more to say. I shoot from the hip and the heart. Sometimes I miss I guess. I'll end this with a quote from the Elena Ferrante novel I'm reading: "What happened, in other words, in the world of adults, in the heads of very reasonable people, in their bodies loaded with knowledge? What reduced them to the most untrustworthy animals, worse than reptiles?
