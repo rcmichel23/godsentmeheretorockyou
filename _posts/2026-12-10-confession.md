@@ -1,5 +1,5 @@
 ---
-title: confession
+title: I think I saw
 date: 2026-12-10T11:53:00.000-05:00
 tags:
   - pics
@@ -7,6 +7,22 @@ image: /images/screen-shot-2026-12-10-at-11.54.34-am.png
 ---
 
 
-#### the past week in photos and admissions
+## the past week in photos and admissions
 
 ![](/images/screen-shot-2026-12-10-at-11.56.41-am.png)
+
+Shhhh
+
+![](/images/screen-shot-2026-12-10-at-12.00.10-pm.png)
+
+I'm so good at stacking glasses and stressing people out and getting drunk in midtown and having fun
+
+![](/images/screen-shot-2026-12-10-at-12.04.23-pm.png)
+
+I miss u
+
+![](/images/screen-shot-2026-12-10-at-12.05.52-pm.png)
+
+One of my favorite houses in the world that I also met Mick Jagger at and everyone at the party thought I was a semi-pro
+
+![]()
