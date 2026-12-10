@@ -13,6 +13,10 @@ image: /images/screen-shot-2026-12-10-at-11.54.34-am.png
 
 I'm sorry we lied
 
+![](/images/dscf0455.jpeg)
+
+He wants to lick my teeth
+
 ![](/images/screen-shot-2026-12-10-at-12.00.10-pm.png)
 
 I'm so good at stacking glasses and stressing people out and getting drunk in midtown and having fun
